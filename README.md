@@ -1,4 +1,4 @@
-# MAX Logistik — Sistem Manajemen Logistik & Persewaan Alat UKM Musik IPB University
+# Sistem Manajemen Logistik & Persewaan Alat UKM Musik IPB University
 
 Aplikasi web CRUD berbasis **PHP Native + PostgreSQL (PDO Prepared Statements)** untuk Tugas Proyek Fase 4 Mata Kuliah Basis Data.
 
